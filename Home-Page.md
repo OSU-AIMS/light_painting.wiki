@@ -1,5 +1,3 @@
-Welcome to the Light Painting wiki!
-
 # What is Light Painting 
 Using a moving light source to paint with long exposure photography.
 
