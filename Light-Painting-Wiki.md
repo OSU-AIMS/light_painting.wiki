@@ -15,6 +15,6 @@ Example:
 - Using ROS's Cartesian motion planner and generate reliable robot motion that can be extrapolated to robotic painting and welding applications in manufacturing.
 
 ## Pages in this Wiki: 
-- RGB 
-- Binary
+- [RGB](https://github.com/OSU-AIMS/light_painting/wiki/RGB-Images)
+- [Binary](https://github.com/OSU-AIMS/light_painting/wiki/Binary-Images)
 - [Grayscale & Gradient](https://github.com/OSU-AIMS/light_painting/wiki/Grayscale-Images-&-Gradients)
