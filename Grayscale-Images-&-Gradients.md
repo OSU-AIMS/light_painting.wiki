@@ -1,5 +1,4 @@
-# Welcome to the light_painting wiki: GrayScale Gradient
-
+# Grayscale Images & Gradients
 Below are used for grayscale images. A single RGB LED and Arduino UNO was used to create the lights. 
 The same method used for RGB, and Binary images is used for Grayscale.
 
