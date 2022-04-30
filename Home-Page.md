@@ -9,6 +9,12 @@ Example:
 - Manual Mode
 - ISO 100
 - F25
+### Arduino Wiring: 
+- Used RGB wiring tutorial available on Arduino website. This can be found here: [Arduino RGB Tutorial](https://create.arduino.cc/projecthub/muhammad-aqib/arduino-rgb-led-tutorial-fc003e)
+
+## Image of Wiring Diagram for RGB LED: 
+![Wiring Diagram for RGB LED](https://hackster.imgix.net/uploads/attachments/697497/rgb_led_arduino_bb_sY5LOs2VhK.png?auto=compress%2Cformat&w=680&h=510&fit=max)
+
 ## Purpose of project: 
 - Using ROS's Cartesian motion planner and generate reliable robot motion that can be extrapolated to robotic painting and welding applications in manufacturing.
 
